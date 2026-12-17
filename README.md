@@ -404,5 +404,4 @@ SmartStage est une application Full Stack permettant la gestion des offres de st
 
 Ce projet met en pratique les concepts d'architecture web, de communication frontend/backend, de gestion des données et d'opérations CRUD étudiés dans le module M117.
 
-**Projet réalisé dans le cadre du module M117 – Architecture Web pour IA, EST Béni Mellal.**#   t e s t  
- 
+**Projet réalisé dans le cadre du module M117 – Architecture Web pour IA, EST Béni Mellal.**
