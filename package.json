@@ -1,0 +1,10 @@
+{
+  "name": "smartstage",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev:frontend": "pnpm --dir frontend dev",
+    "dev:backend": "pnpm --dir backend start:dev",
+    "install:all": "pnpm --dir frontend install && pnpm --dir backend install"
+  }
+}
